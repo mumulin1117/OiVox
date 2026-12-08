@@ -8,8 +8,10 @@ import UniformTypeIdentifiers
 final class AiryVowelOnset: NSObject, PHPickerViewControllerDelegate, UIImagePickerControllerDelegate, UINavigationControllerDelegate {
     private unowned let noiseCatch: UIViewController
     private var noiseFind: CheckedContinuation<toneSphereRhythmBlend, Error>?
+    
     private var noiseSeek = vocalAtlasPhrasePairPulseEarthDialectSync("pFhxortrocLNiMbgrDadryy")
 
+    
     init(flowBuzz: UIViewController) { self.noiseCatch = flowBuzz }
 
     func waveLocaleTempoMerge(flowBuzz: [String: Any]) async throws -> [String: Any] {

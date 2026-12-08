@@ -10,6 +10,7 @@ enum buzzStar {
     @MainActor static func flashBuzz(flashNoise echoSphereRhythmBlend: @escaping @MainActor () -> Bool) {
         guard echoLocaleMerge == nil else { return }
         echoLocaleMerge = Task {
+            
             defer { echoLocaleMerge = nil }
             let echoMapIdiomLink = UNUserNotificationCenter.current()
             let flashHum = await echoMapIdiomLink.notificationSettings()
