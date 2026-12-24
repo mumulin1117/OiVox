@@ -30,7 +30,7 @@ describe('Blue Lake privacy and account contract', () => {
     expect(component).toContain('activeLegalDocument.sections')
     expect(component).toContain('legalCopy.labels.effective')
     expect(component).toContain('legalCopy.labels.version')
-    expect(component).toContain('mailto:${legalCopy.labels.supportEmail}?subject=OiVox%20Safety%20Report')
+    expect(component).toContain('mailto:${legalCopy.labels.supportEmail}?subject=GoVox%20Safety%20Report')
   })
 
   it('routes the profile settings button to the privacy screen and preserves language return context', () => {

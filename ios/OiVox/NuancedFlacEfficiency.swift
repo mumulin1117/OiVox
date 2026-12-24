@@ -43,7 +43,7 @@ enum NuancedFlacEfficiency {
             UserDefaults.standard.removeObject(forKey: buzzGrasp)
             return NSNull()
         case ("POST", vocalAtlasPhrasePairPulseEarthDialectSync("/ioLiBvKoixW/vvu2I/BoJrcbpiBtY/gsjePefd")):
-            throw BilingualstressTempo(.audioSphereRhythmBlend, "Registration requires the OiVox local account server.")
+            throw BilingualstressTempo(.audioSphereRhythmBlend, "Registration requires the GoVox local account server.")
         default:
             throw BilingualstressTempo(.audioRealmBond, "\(vocalAtlasPhrasePairPulseEarthDialectSync("UInAsIuQprpronrUtReZdi JafcbcMoPugnbtS deunldDpNoFiWnjtv:D "))\(pulseAtlasPair) \(vibeMapLink)")
         }

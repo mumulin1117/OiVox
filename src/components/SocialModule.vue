@@ -171,9 +171,9 @@ const profileSummary = computed(() => resolveAccountProfileSummary({
   coinBalance: localCoinBalance.value,
 }))
 const ownProfile = computed(() => ({
-  displayName: props.user?.profile?.displayName || props.user?.email?.split('@')[0] || 'OiVox',
+  displayName: props.user?.profile?.displayName || props.user?.email?.split('@')[0] || 'GoVox',
   avatar: resolveAccountAvatar(props.user),
-  handle: props.user?.profile?.handle || `@${String(accountID).replace(/[^A-Za-z0-9_]/g, '').slice(0, 16).toLowerCase() || 'oivox'}`,
+  handle: props.user?.profile?.handle || `@${String(accountID).replace(/[^A-Za-z0-9_]/g, '').slice(0, 16).toLowerCase() || 'govox'}`,
   countryCode: props.user?.profile?.countryCode || '',
   flagAsset: discoveryFlagAssets[props.user?.profile?.countryCode] || '',
   frameLabel: (() => {

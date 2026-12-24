@@ -163,7 +163,7 @@ function validateProfilePatch(body) {
     patch.preferredLanguage = body.preferredLanguage
   }
   if ('ageRange' in body) {
-    if (!AGE_RANGES.has(body.ageRange)) throw new ApiError(400, 'AGE_RESTRICTED', 'OiVox accounts require an age range of 18 or older.')
+    if (!AGE_RANGES.has(body.ageRange)) throw new ApiError(400, 'AGE_RESTRICTED', 'GoVox accounts require an age range of 18 or older.')
     patch.ageRange = body.ageRange
   }
   if ('interests' in body) {
@@ -178,7 +178,7 @@ function validateRegistrationData(body) {
   const email = normalizeEmail(body.email)
   const password = validatePassword(body.password)
   if (body.acceptedTerms !== true || body.termsVersion !== TERMS_VERSION) throw new ApiError(400, 'TERMS_REQUIRED', 'Accept the current Terms and Privacy Policy.')
-  if (!AGE_RANGES.has(body.ageRange)) throw new ApiError(400, 'AGE_RESTRICTED', 'OiVox accounts require an age range of 18 or older.')
+  if (!AGE_RANGES.has(body.ageRange)) throw new ApiError(400, 'AGE_RESTRICTED', 'GoVox accounts require an age range of 18 or older.')
 
   if (!body.profile || typeof body.profile !== 'object' || Array.isArray(body.profile)) throw new ApiError(400, 'INVALID_DISPLAY_NAME', 'Display name must contain 1 to 32 characters.')
   if (typeof body.profile.displayName !== 'string' || !body.profile.displayName.trim() || body.profile.displayName.trim().length > 32) throw new ApiError(400, 'INVALID_DISPLAY_NAME', 'Display name must contain 1 to 32 characters.')

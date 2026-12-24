@@ -782,7 +782,7 @@ onBeforeUnmount(() => {
           <img :src="arrowLeftIcon" alt=""><span>{{ copy.back }}</span>
         </button>
         <button v-else class="flow-back" type="button" :aria-label="copy.back" :disabled="busy" @click="goBack"><img :src="arrowLeftIcon" alt=""></button>
-        <strong>{{ stage === 'questionnaire' || stage === 'interests' ? copy.step(outerStep) : 'OiVox' }}</strong>
+        <strong>{{ stage === 'questionnaire' || stage === 'interests' ? copy.step(outerStep) : 'GoVox' }}</strong>
         <button v-if="stage === 'questionnaire'" class="flow-nav-action" type="button" @click="skipQuestion">{{ copy.skip }}</button>
         <button v-else-if="stage === 'interests'" class="flow-nav-action" type="button" @click="finishInterests">{{ copy.done }}</button>
         <span v-else class="flow-step">{{ outerStep ? copy.step(outerStep) : '' }}</span>
@@ -1005,7 +1005,7 @@ onBeforeUnmount(() => {
     </section>
 
     <section v-else-if="stage === 'voiceRecord'" class="flow-page voice-record-page">
-      <header class="standalone-nav"><button class="flow-back" type="button" :aria-label="copy.back" @click="cancelVoiceRecording"><img :src="arrowLeftIcon" alt=""></button><strong>OiVox</strong><span /></header>
+      <header class="standalone-nav"><button class="flow-back" type="button" :aria-label="copy.back" @click="cancelVoiceRecording"><img :src="arrowLeftIcon" alt=""></button><strong>GoVox</strong><span /></header>
       <div class="voice-record-content">
         <p class="record-kicker">{{ postCopy.secondsLeft }}</p><strong class="record-count">{{ secondsLeft }}</strong>
         <h1>{{ postCopy.recordTitle }}</h1><p>{{ postCopy.recordHint }}</p>
@@ -1017,7 +1017,7 @@ onBeforeUnmount(() => {
     </section>
 
     <section v-else-if="stage === 'voicePreview'" class="flow-page voice-preview-page">
-      <header class="standalone-nav"><button class="flow-back" type="button" :aria-label="copy.back" @click="stage = 'voiceRecord'"><img :src="arrowLeftIcon" alt=""></button><strong>OiVox</strong><span /></header>
+      <header class="standalone-nav"><button class="flow-back" type="button" :aria-label="copy.back" @click="stage = 'voiceRecord'"><img :src="arrowLeftIcon" alt=""></button><strong>GoVox</strong><span /></header>
       <div class="flow-scroll preview-content">
         <h1>{{ postCopy.previewTitle }}</h1><p>{{ postCopy.previewBody }}</p>
         <button class="play-control" type="button" :disabled="busy" @click="togglePlayback"><span :class="{ pause: isPlaying }" />{{ isPlaying ? postCopy.pause : postCopy.play }}</button>

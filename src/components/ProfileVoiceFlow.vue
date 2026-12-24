@@ -37,7 +37,7 @@ const previewReturnsToProfile = ref(props.startAt === 'preview' && Boolean(props
 let timer = 0
 let startedAt = 0
 const isPlaying = computed(() => playback.value.status === 'playing')
-const displayName = computed(() => props.user?.profile?.displayName || props.user?.email?.split('@')[0] || 'OiVox')
+const displayName = computed(() => props.user?.profile?.displayName || props.user?.email?.split('@')[0] || 'GoVox')
 const countryCode = computed(() => props.user?.profile?.countryCode || '')
 
 function clearTimer() { window.clearInterval(timer); timer = 0 }
@@ -162,7 +162,7 @@ onBeforeUnmount(() => {
   </main>
 
   <main v-else class="profile-voice-preview app-screen">
-    <header><button type="button" :disabled="busy" @click="backFromPreview"><img :src="arrowLeftIcon" alt=""></button><strong>OiVox</strong><span>{{ routeCopy.stepTwo }}</span></header>
+    <header><button type="button" :disabled="busy" @click="backFromPreview"><img :src="arrowLeftIcon" alt=""></button><strong>GoVox</strong><span>{{ routeCopy.stepTwo }}</span></header>
     <section class="profile-voice-preview-scroll">
       <h1>{{ copy.previewTitle }}</h1><p>{{ copy.previewBody }}</p>
       <article class="profile-preview-card">

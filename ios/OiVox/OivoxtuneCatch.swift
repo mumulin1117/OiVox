@@ -10,6 +10,7 @@ struct buzzGrasp: Decodable {
         init?(stringValue: String) {
             guard let key = Self.allCases.first(where: { $0.stringValue == stringValue }) else { return nil }
             self = key
+            
         }
     }
 

@@ -122,7 +122,7 @@ function continueToAuth() {
 
     <section class="welcome-content">
       <header class="welcome-brand">
-        <strong>OiVox</strong>
+        <strong>GoVox</strong>
         <span>{{ t('welcomeTagline') }}</span>
       </header>
 
@@ -212,7 +212,7 @@ function continueToAuth() {
             <h2>{{ item.title }}</h2>
             <p>{{ item.body }}</p>
           </article>
-          <a class="eula-standalone-contact" :href="`mailto:${legalCopy.labels.supportEmail}?subject=OiVox%20Safety%20Report`">{{ legalCopy.labels.contact }}</a>
+          <a class="eula-standalone-contact" :href="`mailto:${legalCopy.labels.supportEmail}?subject=GoVox%20Safety%20Report`">{{ legalCopy.labels.contact }}</a>
         </div>
         <footer class="eula-standalone-action">
           <button class="secondary-pill" type="button" @click="closeEula">{{ t('cancel') }}</button>
@@ -250,7 +250,7 @@ function continueToAuth() {
             <h3>{{ item.title }}</h3>
             <p>{{ item.body }}</p>
           </article>
-          <a class="legal-contact" :href="`mailto:${legalCopy.labels.supportEmail}?subject=OiVox%20Safety%20Report`">{{ legalCopy.labels.contact }}</a>
+          <a class="legal-contact" :href="`mailto:${legalCopy.labels.supportEmail}?subject=GoVox%20Safety%20Report`">{{ legalCopy.labels.contact }}</a>
         </div>
         <div class="eula-actions legal-document-actions">
           <button v-if="accepted" class="secondary-pill" type="button" @click="closeEula">{{ t('close') }}</button>

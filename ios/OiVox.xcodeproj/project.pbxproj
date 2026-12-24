@@ -50,7 +50,7 @@
 		A20000000000000000000006 /* OivoxStoPashion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OivoxStoPashion.swift; sourceTree = "<group>"; };
 		A20000000000000000000007 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		A20000000000000000000008 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		A20000000000000000000009 /* vocalAtlasPhrasePairPulseEarthDialectSync.bundle */ = {isa = PBXFileReference; lastKnownFileType = file; path = vocalAtlasPhrasePairPulseEarthDialectSync.bundle; sourceTree = "<group>"; };
+		A20000000000000000000009 /* vocalAtlasPhrasePairPulseEarthDialectSync.bundle */ = {isa = PBXFileReference; lastKnownFileType = text; path = vocalAtlasPhrasePairPulseEarthDialectSync.bundle; sourceTree = "<group>"; };
 		A2000000000000000000000A /* OiVox.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OiVox.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		A21000000000000000000001 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		A21000000000000000000002 /* ar */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ar; path = ar.lproj/InfoPlist.strings; sourceTree = "<group>"; };
@@ -338,9 +338,9 @@
 				DEVELOPMENT_TEAM = "";
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = OiVox/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = OiVox;
+				INFOPLIST_KEY_CFBundleDisplayName = GoVox;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
-				MARKETING_VERSION = 1.2;
+				MARKETING_VERSION = 1.3;
 				PRODUCT_BUNDLE_IDENTIFIER = com.oivox.app;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -365,9 +365,9 @@
 				DEVELOPMENT_TEAM = "";
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = OiVox/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = OiVox;
+				INFOPLIST_KEY_CFBundleDisplayName = GoVox;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
-				MARKETING_VERSION = 1.2;
+				MARKETING_VERSION = 1.3;
 				PRODUCT_BUNDLE_IDENTIFIER = com.oivox.app;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";

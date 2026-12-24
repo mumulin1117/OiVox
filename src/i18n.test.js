@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs'
 import { beforeEach, describe, expect, it, vi } from 'vitest'
 
 describe('language preference', () => {
@@ -17,6 +18,18 @@ describe('language preference', () => {
     const { useI18n } = await import('./i18n')
     await useI18n().setLocale('ar')
     expect(document.documentElement.dir).toBe('rtl')
+  })
+
+  it('keeps the iOS display name and web title consistent in every language', async () => {
+    const { supportedLanguages, useI18n } = await import('./i18n')
+    const i18n = useI18n()
+    for (const locale of supportedLanguages) {
+      await i18n.setLocale(locale, false)
+      expect(i18n.t('appName')).toBe('GoVox')
+      expect(document.title).toBe(`GoVox — ${i18n.t('language')}`)
+      const strings = readFileSync(`ios/OiVox/${locale}.lproj/InfoPlist.strings`, 'utf8')
+      expect(strings).toContain('"CFBundleDisplayName" = "GoVox";')
+    }
   })
 
   it('uses a concise Agree action on the EULA in every supported language', async () => {

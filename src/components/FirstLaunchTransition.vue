@@ -79,7 +79,7 @@ onBeforeUnmount(() => {
     </div>
 
     <div class="launch-brand" aria-hidden="true">
-      <strong>OiVox</strong>
+      <strong>GoVox</strong>
       <span>{{ copy.tagline }}</span>
     </div>
 
