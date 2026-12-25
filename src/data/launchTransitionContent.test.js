@@ -2,10 +2,10 @@ import { describe, expect, it } from 'vitest'
 import { launchTransitionContent, launchTransitionMessages } from './launchTransitionContent'
 
 describe('launch transition localization', () => {
-  it('covers every supported GoVox language', () => {
+  it('covers every supported OiVox language', () => {
     expect(Object.keys(launchTransitionMessages)).toEqual(['en', 'ar', 'he', 'tr', 'fr', 'de', 'ja', 'ko'])
     Object.values(launchTransitionMessages).forEach((message) => {
-      expect(message.label).toContain('GoVox')
+      expect(message.label).toContain('OiVox')
       expect(message.skip).toBeTruthy()
       expect(message.tagline).toBeTruthy()
     })

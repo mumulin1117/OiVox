@@ -297,7 +297,7 @@ onBeforeUnmount(() => {
 <template>
   <div ref="overlay" class="hub-earth-intro" :data-phase="phase" aria-hidden="true">
     <div class="hub-earth-backdrop" />
-    <strong class="hub-earth-brand">GoVox</strong>
+    <strong class="hub-earth-brand">OiVox</strong>
 
     <div class="hub-earth-title">
       <span

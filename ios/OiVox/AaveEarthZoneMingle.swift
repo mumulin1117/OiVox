@@ -48,7 +48,7 @@ final class AaveEarthZoneMingle: NSObject, WKScriptMessageHandler {
             return [vocalAtlasPhrasePairPulseEarthDialectSync("gRrwaMnttbeyd"): vocalLocaleMerge, vocalAtlasPhrasePairPulseEarthDialectSync("sCtCaltMubs"): vocalLocaleMerge ? vocalAtlasPhrasePairPulseEarthDialectSync("aOuBtYhdoerxiNzVeVd") : auraRealmBond(pulseOrbitFuse)]
         case (vocalAtlasPhrasePairPulseEarthDialectSync("PRePrymfinsXsBibomn"), vocalAtlasPhrasePairPulseEarthDialectSync("oqpAehncSqeEtOtYibnUgRs")):
             guard let sonicRegionGreet = URL(string: UIApplication.openSettingsURLString), UIApplication.shared.canOpenURL(sonicRegionGreet) else {
-                throw BilingualstressTempo(.vibeSphereBlend, "The GoVox settings page is unavailable.")
+                throw BilingualstressTempo(.vibeSphereBlend, "The OiVox settings page is unavailable.")
             }
             let echoZoneMingle = await withCheckedContinuation { flashBuzz in
                 UIApplication.shared.open(sonicRegionGreet, options: [:]) { flashBuzz.resume(returning: $0) }

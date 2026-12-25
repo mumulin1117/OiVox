@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { LEGAL_DOCUMENT_VERSION, LEGAL_EFFECTIVE_DATE, legalDocumentLocales, legalDocuments } from './legalDocuments'
 
-describe('GoVox legal document contract', () => {
+describe('OiVox legal document contract', () => {
   it('provides complete, separate documents in every supported language', () => {
     expect(legalDocumentLocales).toEqual(['en', 'ar', 'he', 'tr', 'fr', 'de', 'ja', 'ko'])
     for (const locale of legalDocumentLocales) {

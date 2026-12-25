@@ -5,7 +5,7 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>en</string>
 	<key>CFBundleDisplayName</key>
-	<string>GoVox</string>
+	<string>OiVox</string>
 	<key>CFBundleExecutable</key>
 	<string>$(EXECUTABLE_NAME)</string>
 	<key>CFBundleIdentifier</key>
@@ -13,7 +13,7 @@
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleName</key>
-	<string>GoVox</string>
+	<string>$(PRODUCT_NAME)</string>
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
@@ -39,11 +39,11 @@
 		<true/>
 	</dict>
 	<key>NSCameraUsageDescription</key>
-	<string>GoVox uses the camera when you take a profile photo, start verification, or begin a one-to-one video call.</string>
+	<string>OiVox uses the camera when you take a profile photo, start verification, or begin a one-to-one video call.</string>
 	<key>NSMicrophoneUsageDescription</key>
-	<string>GoVox uses the microphone for verification, seven-second voice clips, voice messages, and calls.</string>
+	<string>OiVox uses the microphone for verification, seven-second voice clips, voice messages, and calls.</string>
 	<key>NSPhotoLibraryUsageDescription</key>
-	<string>GoVox lets you choose a profile photo from your library only when you open the avatar picker.</string>
+	<string>OiVox lets you choose a profile photo from your library only when you open the avatar picker.</string>
 	<key>UIApplicationSceneManifest</key>
 	<dict>
 		<key>UIApplicationSupportsMultipleScenes</key>

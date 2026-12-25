@@ -334,11 +334,11 @@
 				CODE_SIGN_ENTITLEMENTS = OiVox/OiVox.entitlements;
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Manual;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 3;
 				DEVELOPMENT_TEAM = "";
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = OiVox/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = GoVox;
+				INFOPLIST_KEY_CFBundleDisplayName = OiVox;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				MARKETING_VERSION = 1.3;
 				PRODUCT_BUNDLE_IDENTIFIER = com.oivox.app;
@@ -361,11 +361,11 @@
 				CODE_SIGN_ENTITLEMENTS = OiVox/OiVox.entitlements;
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Manual;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 3;
 				DEVELOPMENT_TEAM = "";
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = OiVox/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = GoVox;
+				INFOPLIST_KEY_CFBundleDisplayName = OiVox;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				MARKETING_VERSION = 1.3;
 				PRODUCT_BUNDLE_IDENTIFIER = com.oivox.app;

@@ -25,10 +25,10 @@ describe('language preference', () => {
     const i18n = useI18n()
     for (const locale of supportedLanguages) {
       await i18n.setLocale(locale, false)
-      expect(i18n.t('appName')).toBe('GoVox')
-      expect(document.title).toBe(`GoVox — ${i18n.t('language')}`)
+      expect(i18n.t('appName')).toBe('OiVox')
+      expect(document.title).toBe(`OiVox — ${i18n.t('language')}`)
       const strings = readFileSync(`ios/OiVox/${locale}.lproj/InfoPlist.strings`, 'utf8')
-      expect(strings).toContain('"CFBundleDisplayName" = "GoVox";')
+      expect(strings).toContain('"CFBundleDisplayName" = "OiVox";')
     }
   })
 

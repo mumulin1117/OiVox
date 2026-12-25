@@ -111,7 +111,7 @@ async function submit() {
       <button class="back-button" type="button" :aria-label="t('back')" @click="emit('back')">
         <img :src="arrowLeftIcon" alt="">
       </button>
-      <strong>GoVox</strong>
+      <strong>OiVox</strong>
       <span class="auth-step">{{ mode === 'signup' ? t('step1of7') : '' }}</span>
     </header>
     <div v-if="mode === 'signup'" class="auth-progress" aria-hidden="true"><span /></div>

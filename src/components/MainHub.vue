@@ -475,8 +475,8 @@ onMounted(() => {
 
     <div class="hub-scroll" :inert="introActive || voiceEarthActive || voiceEarthLockedActive || Boolean(discoveryTransitionUserID) || Boolean(discoveryReturnState) || profileTransitionActive || Boolean(profileReturnState)" :aria-hidden="introActive || voiceEarthActive || voiceEarthLockedActive || discoveryTransitionUserID || discoveryReturnState || profileTransitionActive || profileReturnState ? 'true' : undefined">
       <header class="hub-header">
-        <div class="hub-brand" aria-label="GoVox — Speak Around the World">
-          <strong>GoVox</strong>
+        <div class="hub-brand" aria-label="OiVox — Speak Around the World">
+          <strong>OiVox</strong>
           <small>{{ copy.mainTagline }}</small>
         </div>
 
